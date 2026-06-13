@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Über das Atelier – Sizhu Atelier | Astrologische Kunst</title>
+<meta name="description" content="Das Sizhu Atelier: Wo östliche Astrologie auf zeitlose Kunst trifft. Unsere Geschichte, Philosophie und der Entstehungsprozess unserer Poster.">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div class="announce-bar"><span data-i18n="announce">✦ Kostenloser Versand ab €80 · Handgefertigt in Deutschland · Premium-Papier ✦</span></div>
+
+<header class="site-header">
+  <a href="index.html" class="site-logo"><img src="uploads/logo-1781351115811.png" alt="Sizhu Atelier" width="44" height="44"><div class="logo-text">Sizhu Atelier<small>四柱命理 · 사주팔자</small></div></a>
+  <nav class="site-nav">
+    <div class="nav-item"><a class="nav-link" href="shop.html"><span data-i18n="nav.col">Kollektionen</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><span class="nav-dropdown-label">Bazi &amp; Saju</span><a href="product.html">Bazi Chart Poster</a><a href="shop.html?cat=saju">Saju Poster</a><hr><a href="shop.html?cat=wuxing">Wuxing Kompatibilität</a><a href="shop.html?cat=feuerpferd">Feuerpferd Poster</a><a href="shop.html?cat=praxis">Praxis &amp; Wellness</a></div></div>
+    <div class="nav-item"><a class="nav-link" href="shop.html"><span data-i18n="nav.occ">Anlass</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><a href="shop.html?anlass=hochzeit">Hochzeit &amp; Partnerschaft</a><a href="shop.html?anlass=jahrestag">Jahrestag</a><a href="shop.html?anlass=geburtstag">Geburtstag</a><a href="shop.html?anlass=baby">Babyparty</a></div></div>
+    <div class="nav-item"><a class="nav-link active" href="about.html"><span data-i18n="nav.atelier">Atelier</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><a href="about.html">Über das Atelier</a><a href="about.html#prozess">Der Prozess</a><a href="about.html#philosophie">Philosophie</a></div></div>
+    <a class="nav-link" href="#">Inspiration</a>
+    <a class="nav-link active" href="about.html"><span data-i18n="nav.about">Über uns</span></a>
+    <a class="nav-link" href="contact.html"><span data-i18n="nav.contact">Kontakt</span></a>
+  </nav>
+  <div class="nav-actions">
+    <div class="lang-toggle"><button data-lang="de" onclick="setLang('de')" class="active">DE</button><button data-lang="en" onclick="setLang('en')">EN</button></div>
+    <button class="cart-btn" data-open-cart aria-label="Warenkorb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span class="cart-count" style="display:none">0</span></button>
+    <button class="menu-btn" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <div class="mobile-nav-group"><button class="mobile-nav-group-toggle">Kollektionen <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="14"><path d="M1 1l4 4 4-4"/></svg></button><div class="mobile-nav-sub"><a href="product.html">Bazi Chart Poster</a><a href="shop.html?cat=saju">Saju Poster</a><a href="shop.html?cat=wuxing">Wuxing Kompatibilität</a></div></div>
+  <a class="mobile-nav-direct" href="about.html">Atelier</a><a class="mobile-nav-direct" href="contact.html">Kontakt</a><a class="mobile-nav-direct" href="faq.html">FAQ</a>
+  <div class="mobile-nav-actions"><div class="lang-toggle"><button data-lang="de" onclick="setLang('de')" class="active">DE</button><button data-lang="en" onclick="setLang('en')">EN</button></div></div>
+</div>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-drawer" id="cart-drawer"><div class="cart-drawer-head"><h2 class="cart-drawer-title" data-i18n="cart.title">Warenkorb</h2><button class="cart-close" onclick="closeCart()">✕</button></div><div class="cart-body" id="cart-body"></div><div class="cart-foot"><div class="cart-subtotal"><span data-i18n="cart.subtotal">Zwischensumme</span><strong id="cart-subtotal-val">€ 0.00</strong></div><a href="#" class="btn btn-primary btn-full" data-i18n="cart.checkout">Zur Kasse</a><p class="cart-note" data-i18n="cart.note">Versandkosten werden im Checkout berechnet.</p></div></div>
+
+<main>
+<div class="container">
+
+  <!-- About Hero -->
+  <section class="about-hero fade-up">
+    <span class="eyebrow eyebrow-sage">Das Sizhu Atelier</span>
+    <h1>Wo Astrologie auf Kunst trifft – und Weisheit sichtbar wird</h1>
+    <p class="lead">Sizhu Atelier ist ein Ort, an dem jahrtausendealte östliche Astrologie in zeitlose, handgefertigte Kunstwerke übersetzt wird. Jedes Poster erzählt eine Geschichte – deine Geschichte.</p>
+  </section>
+
+  <!-- Images -->
+  <div class="about-images fade-in">
+    <div style="aspect-ratio:4/5;overflow:hidden;border-radius:1px">
+      <svg viewBox="0 0 500 625" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+        <rect width="500" height="625" fill="#D8D2C4"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#E0D8C8"/><stop offset="100%" stop-color="#C8C0B0"/></linearGradient></defs>
+        <rect width="500" height="625" fill="url(#g1)"/>
+        <!-- Desk with tools -->
+        <rect x="0" y="400" width="500" height="225" fill="#B8B0A0" opacity="0.5"/>
+        <line x1="0" y1="400" x2="500" y2="400" stroke="#A8A098" stroke-width="1" opacity="0.5"/>
+        <!-- Large poster on wall -->
+        <rect x="100" y="60" width="230" height="320" fill="#F8F4EB" stroke="#2A2420" stroke-width="5"/>
+        <text x="215" y="145" text-anchor="middle" font-family="'Noto Serif SC',serif" font-size="30" fill="#1E1A17" letter-spacing="5">四柱</text>
+        <text x="215" y="185" text-anchor="middle" font-family="'Noto Serif SC',serif" font-size="30" fill="#1E1A17" letter-spacing="5">命理</text>
+        <text x="215" y="208" text-anchor="middle" font-family="sans-serif" font-size="7.5" fill="#8B9E7A" letter-spacing="5">BAZI CHART</text>
+        <line x1="145" y1="220" x2="285" y2="220" stroke="#C4A882" stroke-width="0.5" opacity="0.6"/>
+        <!-- Botanical shadow -->
+        <g opacity="0.14" stroke="#7A5A30" stroke-width="1.4" fill="none"><path d="M380 30Q360 60 352 100Q345 140 348 180"/><path d="M364 60Q353 50 345 44"/><path d="M357 85Q344 74 337 71"/><circle cx="345" cy="44" r="4" fill="#7A5A30" stroke="none"/><circle cx="337" cy="71" r="3.5" fill="#7A5A30" stroke="none"/></g>
+        <!-- Paper and pen on desk -->
+        <rect x="60" y="420" width="180" height="130" fill="#F2EDE3" stroke="#D0C8B8" stroke-width="0.8" transform="rotate(-5 150 485)"/>
+        <line x1="80" y1="448" x2="210" y2="440" stroke="#C4B8A0" stroke-width="0.5" opacity="0.6" transform="rotate(-5 145 444)"/>
+        <line x1="80" y1="458" x2="210" y2="450" stroke="#C4B8A0" stroke-width="0.5" opacity="0.4" transform="rotate(-5 145 454)"/>
+        <rect x="290" y="415" width="8" height="100" rx="3" fill="#5C4030" opacity="0.75" transform="rotate(12 294 465)"/>
+        <ellipse cx="304" cy="418" rx="4" ry="7" fill="#1E1A14" opacity="0.85" transform="rotate(12 304 418)"/>
+        <!-- Ink stone -->
+        <ellipse cx="390" cy="480" rx="48" ry="30" fill="#2A2420" opacity="0.7"/>
+        <ellipse cx="390" cy="475" rx="28" ry="14" fill="#1A1410" opacity="0.8"/>
+      </svg>
+    </div>
+    <div style="aspect-ratio:4/5;overflow:hidden;border-radius:1px">
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+        <rect width="400" height="500" fill="#DDD6C8"/>
+        <defs><linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#D4CCB8"/><stop offset="100%" stop-color="#E0D8C8"/></linearGradient></defs>
+        <rect width="400" height="500" fill="url(#g2)"/>
+        <!-- Close-up of chart on paper -->
+        <rect x="30" y="60" width="340" height="380" fill="#F5F0E6" transform="rotate(3 200 250)" stroke="#C8C0B0" stroke-width="0.8"/>
+        <text x="200" y="150" text-anchor="middle" font-family="'Noto Serif SC',serif" font-size="22" fill="#1E1A17" letter-spacing="3" transform="rotate(3 200 150)">四柱命理</text>
+        <!-- Grid suggestion -->
+        <line x1="120" y1="210" x2="120" y2="340" stroke="#D4C8B8" stroke-width="0.5" transform="rotate(3 200 275)"/>
+        <line x1="170" y1="210" x2="170" y2="340" stroke="#D4C8B8" stroke-width="0.5" transform="rotate(3 200 275)"/>
+        <line x1="220" y1="210" x2="220" y2="340" stroke="#D4C8B8" stroke-width="0.5" transform="rotate(3 200 275)"/>
+        <line x1="270" y1="210" x2="270" y2="340" stroke="#D4C8B8" stroke-width="0.5" transform="rotate(3 200 275)"/>
+        <text x="145" y="278" text-anchor="middle" font-family="serif" font-size="26" fill="#5A6E80" transform="rotate(3 145 278)">庚</text>
+        <text x="195" y="278" text-anchor="middle" font-family="serif" font-size="26" fill="#9A7A20" transform="rotate(3 195 278)">戊</text>
+        <text x="245" y="278" text-anchor="middle" font-family="serif" font-size="26" fill="#B03020" transform="rotate(3 245 278)">丙</text>
+        <text x="295" y="278" text-anchor="middle" font-family="serif" font-size="26" fill="#3A6B44" transform="rotate(3 295 278)">甲</text>
+        <!-- Hand suggestion -->
+        <g opacity="0.3"><ellipse cx="310" cy="420" rx="60" ry="45" fill="#C4A882" transform="rotate(-15 310 420)"/></g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Story Section -->
+  <section class="story-section" id="prozess">
+    <div class="story-label fade-in"><span class="eyebrow">Die Geschichte</span></div>
+    <div class="story-content fade-up">
+      <h2>Aus einer Faszination<br>wurde ein Atelier</h2>
+      <p>Sizhu Atelier entstand aus einer tiefen Faszination für die Weisheit östlicher Astrologie und dem Wunsch, diese in einer Form zu bewahren, die man anfassen, betrachten und täglich spüren kann. Was als persönliches Projekt begann, wurde zu einem Atelier mit einer klaren Mission.</p>
+      <p>Der Name Sizhu (四柱) bedeutet »Vier Säulen« und bezeichnet das Herzstück des Bazi Chart – die vier Säulen aus Geburtsjahr, -monat, -tag und -stunde, die gemeinsam eine einzigartige kosmische Signatur ergeben. Diese Signatur wird bei uns zum Kunstwerk.</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- Values -->
+  <section class="story-section" id="philosophie">
+    <div class="story-label fade-in"><span class="eyebrow">Unsere Werte</span></div>
+    <div class="story-content fade-up">
+      <h2>Das Handwerk hinter jedem Poster</h2>
+      <p>Jedes Poster im Sizhu Atelier folgt demselben Prinzip: Kein Template, keine Massenproduktion – nur handgefertigte, individuelle Gestaltung, die deiner kosmischen Geschichte gerecht wird.</p>
+      <div class="values-grid">
+        <div class="value-card"><div class="value-card-num">01</div><h3>Präzision</h3><p>Jeder Chart wird exakt auf Basis deines Geburtsdatums, der Uhrzeit und des Ortes berechnet.</p></div>
+        <div class="value-card"><div class="value-card-num">02</div><h3>Handwerk</h3><p>Kein Template. Jedes Design entsteht von Grund auf – im Dialog mit deiner kosmischen Energie.</p></div>
+        <div class="value-card"><div class="value-card-num">03</div><h3>Ästhetik</h3><p>Japandi-Ästhetik, Wabi-Sabi-Charakter, Premium-Naturpapier. Poster, die im Raum wirken.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- Process -->
+  <section class="story-section">
+    <div class="story-label fade-in"><span class="eyebrow">Der Prozess</span></div>
+    <div class="story-content fade-up">
+      <h2>Von der Bestellung zum Kunstwerk</h2>
+      <p>Nach Eingang deiner Bestellung berechnen wir deinen persönlichen Bazi oder Saju Chart auf Basis deiner Geburtsdaten. Anschließend entwerfen wir das Poster individuell und stellen die Druckdatei zur Verfügung.</p>
+      <div class="values-list" style="margin:1.5rem 0 2rem">
+        <div class="value-item"><span class="value-dot"></span><strong style="color:var(--ink);font-weight:500">Schritt 1:</strong>&nbsp;Du gibst deine Geburtsdaten ein</div>
+        <div class="value-item"><span class="value-dot"></span><strong style="color:var(--ink);font-weight:500">Schritt 2:</strong>&nbsp;Wir berechnen deinen individuellen Chart</div>
+        <div class="value-item"><span class="value-dot"></span><strong style="color:var(--ink);font-weight:500">Schritt 3:</strong>&nbsp;Handgefertigtes Design in 1–2 Werktagen</div>
+        <div class="value-item"><span class="value-dot"></span><strong style="color:var(--ink);font-weight:500">Schritt 4:</strong>&nbsp;Premium-Druck und Versand in 3–5 Werktagen</div>
+      </div>
+      <a href="product.html" class="btn btn-primary">Jetzt bestellen</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <span class="eyebrow" style="display:block;margin-bottom:1rem">Bereit für dein Poster?</span>
+    <h2>Deine kosmische Geschichte<br>als Kunstwerk</h2>
+    <p>Entdecke unsere Kollektion und lass dein personalisiertes Poster entstehen.</p>
+    <a href="shop.html" class="btn btn-primary btn-lg">Kollektion entdecken</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><span class="logo-text" style="color:rgba(245,240,232,0.9);display:block;margin-bottom:1rem">Sizhu Atelier<small style="color:rgba(245,240,232,0.4)">四柱命理 · 사주팔자</small></span><p data-i18n="footer.claim">Astrologische Kunst für deine kosmische Geschichte.</p><div class="footer-social"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Pinterest">pt</a><a href="#" aria-label="TikTok">tk</a></div></div>
+      <div class="footer-col"><h4>Kollektionen</h4><ul><li><a href="product.html">Bazi Chart Poster</a></li><li><a href="shop.html?cat=saju">Saju Poster</a></li><li><a href="shop.html?cat=wuxing">Wuxing Poster</a></li></ul></div>
+      <div class="footer-col"><h4>Atelier</h4><ul><li><a href="about.html">Über das Atelier</a></li><li><a href="contact.html">Kontakt</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="footer-col"><h4>Rechtliches</h4><ul><li><a href="#">Datenschutz</a></li><li><a href="#">Impressum</a></li><li><a href="#">AGB</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Sizhu Atelier. Alle Rechte vorbehalten.</span><nav class="footer-legal"><a href="#">Datenschutz</a><a href="#">Impressum</a><a href="#">AGB</a></nav></div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

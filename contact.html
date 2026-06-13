@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt – Sizhu Atelier</title>
+<meta name="description" content="Kontaktiere das Sizhu Atelier für individuelle Poster-Anfragen, Auftragsarbeiten und Fragen zu unserer Kollektion.">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div class="announce-bar"><span data-i18n="announce">✦ Kostenloser Versand ab €80 · Handgefertigt in Deutschland · Premium-Papier ✦</span></div>
+
+<header class="site-header">
+  <a href="index.html" class="site-logo"><img src="uploads/logo-1781351115811.png" alt="Sizhu Atelier" width="44" height="44"><div class="logo-text">Sizhu Atelier<small>四柱命理 · 사주팔자</small></div></a>
+  <nav class="site-nav">
+    <div class="nav-item"><a class="nav-link" href="shop.html"><span data-i18n="nav.col">Kollektionen</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><span class="nav-dropdown-label">Bazi &amp; Saju</span><a href="product.html">Bazi Chart Poster</a><a href="shop.html?cat=saju">Saju Poster</a><hr><a href="shop.html?cat=wuxing">Wuxing Kompatibilität</a><a href="shop.html?cat=feuerpferd">Feuerpferd Poster</a><a href="shop.html?cat=praxis">Praxis &amp; Wellness</a></div></div>
+    <div class="nav-item"><a class="nav-link" href="shop.html"><span data-i18n="nav.occ">Anlass</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><a href="shop.html?anlass=hochzeit">Hochzeit &amp; Partnerschaft</a><a href="shop.html?anlass=jahrestag">Jahrestag</a><a href="shop.html?anlass=geburtstag">Geburtstag</a><a href="shop.html?anlass=baby">Babyparty</a></div></div>
+    <div class="nav-item"><a class="nav-link" href="about.html"><span data-i18n="nav.atelier">Atelier</span> <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="9" height="6"><path d="M1 1l4 4 4-4"/></svg></a><div class="nav-dropdown"><a href="about.html">Über das Atelier</a><a href="about.html#prozess">Der Prozess</a></div></div>
+    <a class="nav-link" href="about.html"><span data-i18n="nav.about">Über uns</span></a>
+    <a class="nav-link active" href="contact.html"><span data-i18n="nav.contact">Kontakt</span></a>
+  </nav>
+  <div class="nav-actions">
+    <div class="lang-toggle"><button data-lang="de" onclick="setLang('de')" class="active">DE</button><button data-lang="en" onclick="setLang('en')">EN</button></div>
+    <button class="cart-btn" data-open-cart aria-label="Warenkorb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span class="cart-count" style="display:none">0</span></button>
+    <button class="menu-btn" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <div class="mobile-nav-group"><button class="mobile-nav-group-toggle">Kollektionen <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" width="14"><path d="M1 1l4 4 4-4"/></svg></button><div class="mobile-nav-sub"><a href="product.html">Bazi Chart Poster</a><a href="shop.html?cat=saju">Saju Poster</a><a href="shop.html?cat=wuxing">Wuxing Kompatibilität</a></div></div>
+  <a class="mobile-nav-direct" href="about.html">Atelier</a><a class="mobile-nav-direct" href="contact.html">Kontakt</a><a class="mobile-nav-direct" href="faq.html">FAQ</a>
+  <div class="mobile-nav-actions"><div class="lang-toggle"><button data-lang="de" onclick="setLang('de')" class="active">DE</button><button data-lang="en" onclick="setLang('en')">EN</button></div></div>
+</div>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-drawer" id="cart-drawer"><div class="cart-drawer-head"><h2 class="cart-drawer-title" data-i18n="cart.title">Warenkorb</h2><button class="cart-close" onclick="closeCart()">✕</button></div><div class="cart-body" id="cart-body"></div><div class="cart-foot"><div class="cart-subtotal"><span data-i18n="cart.subtotal">Zwischensumme</span><strong id="cart-subtotal-val">€ 0.00</strong></div><a href="#" class="btn btn-primary btn-full" data-i18n="cart.checkout">Zur Kasse</a><p class="cart-note" data-i18n="cart.note">Versandkosten werden im Checkout berechnet.</p></div></div>
+
+<main>
+<div class="container">
+  <div class="contact-wrap">
+
+    <!-- Info -->
+    <div class="contact-info fade-up">
+      <span class="eyebrow eyebrow-sage">Schreib uns</span>
+      <h1>Kontakt aufnehmen</h1>
+      <p>Du hast eine Frage zu einem Poster, möchtest ein individuelles Design anfragen oder bist an einer Kooperation interessiert? Wir freuen uns auf deine Nachricht.</p>
+      <div style="display:flex;flex-direction:column;gap:0">
+        <div class="contact-link-row">
+          <div>
+            <strong>E-Mail</strong>
+            <a href="mailto:hallo@sizhuatelier.de">hallo@sizhuatelier.de</a>
+          </div>
+        </div>
+        <div class="contact-link-row">
+          <div>
+            <strong>Instagram</strong>
+            <a href="#" style="color:var(--sage-dark)">@sizhuatelier</a>
+          </div>
+        </div>
+        <div class="contact-link-row">
+          <div>
+            <strong>Antwortzeit</strong>
+            <span>In der Regel innerhalb von 24–48 Stunden</span>
+          </div>
+        </div>
+        <div class="contact-link-row">
+          <div>
+            <strong>Auftragsarbeiten</strong>
+            <span>Individuelle Designs für Praxen, Studios und Unternehmen auf Anfrage</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Small poster preview -->
+      <div style="margin-top:3rem;display:flex;justify-content:flex-start">
+        <div class="poster-frame poster-frame-sm">
+          <svg viewBox="0 0 120 170" xmlns="http://www.w3.org/2000/svg" width="120" height="170">
+            <rect width="120" height="170" fill="#F8F4EB"/>
+            <rect x="5" y="5" width="110" height="160" fill="none" stroke="#8B6F4E" stroke-width="0.5" opacity="0.4"/>
+            <text x="60" y="50" text-anchor="middle" font-family="'Noto Serif SC',serif" font-size="14" fill="#1E1A17" letter-spacing="2">四柱</text>
+            <text x="60" y="70" text-anchor="middle" font-family="'Noto Serif SC',serif" font-size="14" fill="#1E1A17" letter-spacing="2">命理</text>
+            <text x="60" y="85" text-anchor="middle" font-family="sans-serif" font-size="5" fill="#8B9E7A" letter-spacing="3">BAZI CHART</text>
+            <line x1="30" y1="92" x2="90" y2="92" stroke="#C4A882" stroke-width="0.4" opacity="0.6"/>
+            <line x1="45" y1="100" x2="45" y2="140" stroke="#D4C8B8" stroke-width="0.3"/><line x1="65" y1="100" x2="65" y2="140" stroke="#D4C8B8" stroke-width="0.3"/><line x1="85" y1="100" x2="85" y2="140" stroke="#D4C8B8" stroke-width="0.3"/>
+            <text x="35" y="122" text-anchor="middle" font-family="serif" font-size="12" fill="#5A6E80">庚</text><text x="55" y="122" text-anchor="middle" font-family="serif" font-size="12" fill="#9A7A20">戊</text><text x="75" y="122" text-anchor="middle" font-family="serif" font-size="12" fill="#B03020">丙</text><text x="95" y="122" text-anchor="middle" font-family="serif" font-size="12" fill="#3A6B44">甲</text>
+            <line x1="28" y1="130" x2="92" y2="130" stroke="#D4C8B8" stroke-width="0.3"/>
+            <text x="35" y="145" text-anchor="middle" font-family="serif" font-size="12" fill="#2A4B7A">子</text><text x="55" y="145" text-anchor="middle" font-family="serif" font-size="12" fill="#5A6E80">申</text><text x="75" y="145" text-anchor="middle" font-family="serif" font-size="12" fill="#B03020">午</text><text x="95" y="145" text-anchor="middle" font-family="serif" font-size="12" fill="#2A4B7A">子</text>
+            <text x="60" y="162" text-anchor="middle" font-family="sans-serif" font-size="4" fill="#B5A898" letter-spacing="1.5">SIZHU ATELIER</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-wrap fade-up d2">
+      <h2 class="contact-form-title">Schreib uns</h2>
+      <form id="contact-form" onsubmit="this.querySelector('[type=submit]').textContent='Nachricht gesendet ✓';this.querySelector('[type=submit]').disabled=true;return false;">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label" for="contact-name">Name <sup>*</sup></label>
+            <input class="form-input" type="text" id="contact-name" name="name" placeholder="Dein Name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-email">E-Mail <sup>*</sup></label>
+            <input class="form-input" type="email" id="contact-email" name="email" placeholder="deine@email.de" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contact-subject">Betreff</label>
+          <input class="form-input" type="text" id="contact-subject" name="subject" placeholder="z.B. Anfrage Bazi Chart Poster">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contact-message">Nachricht <sup>*</sup></label>
+          <textarea class="form-input" id="contact-message" name="message" rows="6" placeholder="Erzähl uns von deinem Wunsch-Poster, deinem Anlass oder deiner Frage …" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Nachricht senden</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<!-- Newsletter -->
+<section class="newsletter-section">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(245,240,232,0.45);display:block;margin-bottom:.75rem">Atelier Newsletter</span>
+    <h2>Bleib in Verbindung</h2>
+    <p>Neue Poster, Saisonale Kollektionen und exklusive Atelier-Einblicke – direkt in dein Postfach.</p>
+    <form class="newsletter-form" onsubmit="this.querySelector('.newsletter-submit').textContent='✓';this.querySelector('.newsletter-submit').disabled=true;return false;">
+      <input class="newsletter-input" type="email" placeholder="Deine E-Mail-Adresse" required>
+      <button class="newsletter-submit" type="submit">Eintragen</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><span class="logo-text" style="color:rgba(245,240,232,0.9);display:block;margin-bottom:1rem">Sizhu Atelier<small style="color:rgba(245,240,232,0.4)">四柱命理 · 사주팔자</small></span><p data-i18n="footer.claim">Astrologische Kunst für deine kosmische Geschichte.</p><div class="footer-social"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Pinterest">pt</a><a href="#" aria-label="TikTok">tk</a></div></div>
+      <div class="footer-col"><h4>Kollektionen</h4><ul><li><a href="product.html">Bazi Chart Poster</a></li><li><a href="shop.html?cat=saju">Saju Poster</a></li><li><a href="shop.html?cat=wuxing">Wuxing Poster</a></li></ul></div>
+      <div class="footer-col"><h4>Atelier</h4><ul><li><a href="about.html">Über das Atelier</a></li><li><a href="contact.html">Kontakt</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="footer-col"><h4>Rechtliches</h4><ul><li><a href="#">Datenschutz</a></li><li><a href="#">Impressum</a></li><li><a href="#">AGB</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Sizhu Atelier. Alle Rechte vorbehalten.</span><nav class="footer-legal"><a href="#">Datenschutz</a><a href="#">Impressum</a><a href="#">AGB</a></nav></div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
